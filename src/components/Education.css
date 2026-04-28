@@ -1,0 +1,135 @@
+.education-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.ed-cert-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.education-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.cert-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.edu-card {
+  display: flex;
+  gap: 2rem;
+  padding: 3rem 2rem;
+  height: 100%;
+}
+
+.edu-icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  background: rgba(139, 92, 246, 0.15);
+  border-radius: 50%;
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  flex-shrink: 0;
+}
+
+.edu-icon {
+  font-size: 2.5rem;
+  color: var(--accent-primary);
+}
+
+.edu-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.degree {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 0.8rem;
+}
+
+.university {
+  font-size: 1.1rem;
+  color: var(--accent-secondary);
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.board {
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.year-badge {
+  align-self: flex-start;
+  background: linear-gradient(135deg, rgba(139,92,246,0.2), rgba(59,130,246,0.2));
+  color: var(--text-main);
+  padding: 0.5rem 1.2rem;
+  border-radius: 2rem;
+  font-weight: 600;
+  border: 1px solid rgba(255,255,255,0.1);
+  margin-top: auto;
+}
+
+/* Certifications */
+.cert-card {
+  padding: 2.5rem 2rem;
+  height: 100%;
+}
+
+.cert-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.cert-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.02);
+  padding: 0.8rem 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.cert-item:hover {
+  background: rgba(255, 255, 255, 0.06);
+  transform: translateX(5px);
+  color: var(--text-main);
+}
+
+.cert-bullet {
+  color: var(--accent-primary);
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 992px) {
+  .ed-cert-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .edu-card {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+  
+  .year-badge {
+    align-self: center;
+    margin-top: 1rem;
+  }
+}
